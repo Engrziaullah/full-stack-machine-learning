@@ -16,7 +16,7 @@ reference or a starting point for your own practice.
 - [Prerequisites](#prerequisites)
 - [Repo structure](#repo-structure)
   - [deep-learning/](#deep-learning)
-  - [machine-learning-projects/](#machine-learning-projects)
+  - [curriculum/](#curriculum)
 - [Further reading](#further-reading)
 - [Contributing](#contributing)
 - [License](#license)
@@ -48,7 +48,7 @@ data, or skip it and just read the code if you don't.
 - Python 3.8+
 - Jupyter Notebook or JupyterLab
 - [Git LFS](https://git-lfs.com/) if you want the large datasets in
-  `machine-learning-projects/06-transfer-learning/` and a few files in
+  `curriculum/06-transfer-learning/` and a few files in
   `07-nlp/` and `05-deep-learning/`
 - Key libraries: `numpy`, `pandas`, `matplotlib`, `scikit-learn`,
   `tensorflow`/`keras`, `torch`, `nltk`/`spacy`, `fastapi`, `flask` - see
@@ -59,7 +59,7 @@ data, or skip it and just read the code if you don't.
 ```
 .
 ├── deep-learning/               # Neural networks: Keras, PyTorch, TF course
-├── machine-learning-projects/   # 12-part progression: EDA -> CV -> APIs
+├── curriculum/                   # 12-part progression: EDA -> CV -> APIs
 ├── requirements.txt
 ├── resources.md                 # Links to official docs studied alongside this repo
 ├── LICENSE
@@ -72,13 +72,13 @@ Neural network fundamentals and practice, in Keras and PyTorch, plus a
 structured TensorFlow 2.0 course (third-party, attributed in its own
 README). See [deep-learning/README.md](deep-learning/README.md).
 
-### [machine-learning-projects/](machine-learning-projects/)
+### [curriculum/](curriculum/)
 
 A 12-part, roughly progressive set of guides: EDA, preprocessing,
 regression, classification, deep learning, transfer learning, NLP (two
 passes), a complete deep learning course with deployed demo apps, FastAPI,
 Flask, and computer vision. See
-[machine-learning-projects/README.md](machine-learning-projects/README.md)
+[curriculum/README.md](curriculum/README.md)
 for the full folder map and recommended order.
 
 ## Further reading

@@ -28,5 +28,5 @@ Two kinds of content live here:
 - `tensorflow`/`keras` and `torch`/`torchvision` (see root
   [requirements.txt](../requirements.txt))
 - Basic Python and a first pass at classical ML (see
-  [machine-learning-projects/](../machine-learning-projects/) if you want
+  [curriculum/](../curriculum/) if you want
   that grounding first)

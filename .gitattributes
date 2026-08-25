@@ -12,9 +12,9 @@
 *.ubyte filter=lfs diff=lfs merge=lfs -text
 
 # CIFAR-10 batch files ship with no file extension
-machine-learning-projects/06-transfer-learning/data/cifar-10-batches-py/* filter=lfs diff=lfs merge=lfs -text
+curriculum/06-transfer-learning/data/cifar-10-batches-py/* filter=lfs diff=lfs merge=lfs -text
 
 # Large third-party corpora/datasets kept via LFS rather than excluded
-machine-learning-projects/07-nlp/training.1600000.processed.noemoticon.csv filter=lfs diff=lfs merge=lfs -text
-machine-learning-projects/07-nlp/text8 filter=lfs diff=lfs merge=lfs -text
-machine-learning-projects/05-deep-learning/mnist_train.csv filter=lfs diff=lfs merge=lfs -text
+curriculum/07-nlp/training.1600000.processed.noemoticon.csv filter=lfs diff=lfs merge=lfs -text
+curriculum/07-nlp/text8 filter=lfs diff=lfs merge=lfs -text
+curriculum/05-deep-learning/mnist_train.csv filter=lfs diff=lfs merge=lfs -text

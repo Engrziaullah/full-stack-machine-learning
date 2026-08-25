@@ -25,8 +25,8 @@ reference or a starting point for your own practice.
 
 ```bash
 # 1. Clone
-git clone <this-repo-url>
-cd ai-models
+git clone https://github.com/Engrziaullah/full-stack-machine-learning.git
+cd full-stack-machine-learning
 
 # 2. (Recommended) create a virtual environment
 python -m venv venv

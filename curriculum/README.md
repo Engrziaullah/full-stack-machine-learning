@@ -14,12 +14,11 @@ shipping a model behind an API.
 | [04-classification/](04-classification/) | Logistic regression, KNN, SVM, Naive Bayes, decision trees, random forest, k-means |
 | [05-deep-learning/](05-deep-learning/) | ANN project: rain prediction (see also [deep-learning/](../deep-learning/) for the broader DL curriculum) |
 | [06-transfer-learning/](06-transfer-learning/) | VGG-16/ResNet/Inception, YOLOv8 object detection |
-| [07-nlp/](07-nlp/) | NLP experiments: classic ML, RNNs, BERT/transformers |
-| [08-nlp-complete-guide/](08-nlp-complete-guide/) | Structured NLP course: preprocessing, feature extraction, Word2Vec, classification, POS tagging |
-| [09-deep-learning-complete-guide/](09-deep-learning-complete-guide/) | Deep learning theory + code from fundamentals through transformers, plus two deployed demo apps |
-| [10-fastapi-complete-guide/](10-fastapi-complete-guide/) | Serving an ML model behind a FastAPI backend |
-| [11-flask-complete-guide/](11-flask-complete-guide/) | Flask basics: routes, templates, forms |
-| [12-computer-vision-guide/](12-computer-vision-guide/) | OpenCV basics |
+| [07-nlp-complete-guide/](07-nlp-complete-guide/) | Structured NLP course: preprocessing, feature extraction, Word2Vec, classification, POS tagging |
+| [08-deep-learning-complete-guide/](08-deep-learning-complete-guide/) | Deep learning theory + code from fundamentals through transformers, plus two deployed demo apps |
+| [09-fastapi-complete-guide/](09-fastapi-complete-guide/) | Serving an ML model behind a FastAPI backend |
+| [10-flask-complete-guide/](10-flask-complete-guide/) | Flask basics: routes, templates, forms |
+| [11-computer-vision-guide/](11-computer-vision-guide/) | OpenCV basics |
 
 ## Notes on specific folders
 
@@ -33,9 +32,10 @@ shipping a model behind an API.
   [.gitattributes](../.gitattributes)) rather than committed as plain files;
   the COCO dataset's 122k+ label text files are excluded entirely via
   `.gitignore` - re-download via the official COCO tools if you need them.
-- **07-nlp/**: `NLP_Models.ipynb` had a large embedded output dump that was
-  stripped before committing (see the repo's notebook cleanup notes).
-- **09-deep-learning-complete-guide/**: `Deep learning projects/` contains
+- A previous `07-nlp/` folder (RNN/BERT sentiment experiments) was removed
+  as redundant with 07-nlp-complete-guide's more structured coverage; the
+  remaining folders were renumbered to close the gap.
+- **08-deep-learning-complete-guide/**: `Deep learning projects/` contains
   two small Streamlit demo apps (digit recognition, cat vs. dog classifier)
   with their trained model files tracked via Git LFS.
 
@@ -43,8 +43,8 @@ shipping a model behind an API.
 
 - Python 3.8+
 - See root [requirements.txt](../requirements.txt) for the full dependency
-  list; not every folder needs every package (e.g. only 06, 07, 08, 09 need
+  list; not every folder needs every package (e.g. only 06, 07, 08 need
   deep learning / NLP libraries - 01 through 04 only need
   `numpy`/`pandas`/`matplotlib`/`scikit-learn`).
-- 10-fastapi-complete-guide and 11-flask-complete-guide additionally need
+- 09-fastapi-complete-guide and 10-flask-complete-guide additionally need
   `fastapi`/`uvicorn` and `flask` respectively.

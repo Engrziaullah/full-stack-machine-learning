@@ -7,9 +7,6 @@
 # instead of versioning someone else's dataset labels one file at a time.
 curriculum/06-transfer-learning/datasets/coco/labels/
 
-# Downloaded NLTK corpus data (punkt tokenizer models) - re-download via
-# nltk.download('punkt') instead of committing 49MB of third-party corpora.
-curriculum/07-nlp/Basic/nltk_data/
 
 # Orphaned third-party image dataset (beaches/bus/dinosaurs/etc.) - not
 # referenced by any notebook in this repo, not the author's own images.

@@ -15,6 +15,4 @@
 curriculum/06-transfer-learning/data/cifar-10-batches-py/* filter=lfs diff=lfs merge=lfs -text
 
 # Large third-party corpora/datasets kept via LFS rather than excluded
-curriculum/07-nlp/training.1600000.processed.noemoticon.csv filter=lfs diff=lfs merge=lfs -text
-curriculum/07-nlp/text8 filter=lfs diff=lfs merge=lfs -text
 curriculum/05-deep-learning/mnist_train.csv filter=lfs diff=lfs merge=lfs -text

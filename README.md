@@ -48,8 +48,7 @@ data, or skip it and just read the code if you don't.
 - Python 3.8+
 - Jupyter Notebook or JupyterLab
 - [Git LFS](https://git-lfs.com/) if you want the large datasets in
-  `curriculum/06-transfer-learning/` and a few files in
-  `07-nlp/` and `05-deep-learning/`
+  `curriculum/06-transfer-learning/` and a few files in `05-deep-learning/`
 - Key libraries: `numpy`, `pandas`, `matplotlib`, `scikit-learn`,
   `tensorflow`/`keras`, `torch`, `nltk`/`spacy`, `fastapi`, `flask` - see
   [requirements.txt](requirements.txt) for the complete list

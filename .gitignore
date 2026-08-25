@@ -1,0 +1,42 @@
+# --- Course material excluded from this public repo (see resources.md) ---
+# Official docs / paid course PDFs - not original work, never committed.
+/Machine Learning/
+
+# --- Third-party dataset debris ---
+# 122k+ tiny COCO label files - re-download via the official COCO tools
+# instead of versioning someone else's dataset labels one file at a time.
+machine-learning-projects/06-transfer-learning/datasets/coco/labels/
+
+# Downloaded NLTK corpus data (punkt tokenizer models) - re-download via
+# nltk.download('punkt') instead of committing 49MB of third-party corpora.
+machine-learning-projects/07-nlp/Basic/nltk_data/
+
+# Orphaned third-party image dataset (beaches/bus/dinosaurs/etc.) - not
+# referenced by any notebook in this repo, not the author's own images.
+machine-learning-projects/05-deep-learning/dataset/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Editors ---
+.vscode/
+.idea/

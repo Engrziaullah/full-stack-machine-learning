@@ -1,0 +1,20 @@
+# Git LFS tracking for files too large for plain git.
+# NOTE: total LFS-tracked content here is well over 1GB - GitHub's free LFS
+# tier (1GB storage / 1GB bandwidth per month) will not cover this. You'll
+# need a paid Data Pack or LFS storage add-on for clones/pulls to work
+# reliably once this is pushed.
+
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
+*.ubyte filter=lfs diff=lfs merge=lfs -text
+
+# CIFAR-10 batch files ship with no file extension
+machine-learning-projects/06-transfer-learning/data/cifar-10-batches-py/* filter=lfs diff=lfs merge=lfs -text
+
+# Large third-party corpora/datasets kept via LFS rather than excluded
+machine-learning-projects/07-nlp/training.1600000.processed.noemoticon.csv filter=lfs diff=lfs merge=lfs -text
+machine-learning-projects/07-nlp/text8 filter=lfs diff=lfs merge=lfs -text
+machine-learning-projects/05-deep-learning/mnist_train.csv filter=lfs diff=lfs merge=lfs -text

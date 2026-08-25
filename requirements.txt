@@ -1,0 +1,63 @@
+# Requirements compiled from the actual imports used across the notebooks and
+# scripts in this repo. Not every notebook needs every package - see each
+# folder's README for what's actually used there.
+
+# Core data science
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+missingno
+pandas-profiling
+
+# Classical ML
+scikit-learn
+imbalanced-learn
+joblib
+mlxtend
+fuzzywuzzy
+python-Levenshtein
+
+# Deep learning
+tensorflow
+keras
+torch
+torchvision
+tensorflow-hub
+tensorflow-text
+tensorflow-datasets
+tensorflow-addons
+tensorflow-model-optimization
+
+# NLP
+nltk
+spacy
+gensim
+transformers
+nlpaug
+textblob
+wordcloud
+ekphrasis
+googletrans==4.0.0-rc1
+
+# Computer vision
+opencv-python
+Pillow
+ultralytics
+efficientnet-pytorch
+
+# Web frameworks / APIs
+fastapi
+uvicorn
+pydantic
+flask
+streamlit
+requests
+
+# Misc utilities
+wget
+
+# Notebook environment
+jupyter
+notebook

@@ -20,6 +20,9 @@ shipping a model behind an API.
 | [10-flask-complete-guide/](10-flask-complete-guide/) | Flask basics: routes, templates, forms |
 | [11-computer-vision-guide/](11-computer-vision-guide/) | OpenCV basics |
 
+Every folder above has its own README with a full notebook/file breakdown -
+click through for details.
+
 ## Notes on specific folders
 
 - **05-deep-learning/**: the two generic tutorial notebooks that used to live

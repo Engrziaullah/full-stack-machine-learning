@@ -35,9 +35,11 @@ shipping a model behind an API.
 - A previous `07-nlp/` folder (RNN/BERT sentiment experiments) was removed
   as redundant with 07-nlp-complete-guide's more structured coverage; the
   remaining folders were renumbered to close the gap.
-- **08-deep-learning-complete-guide/**: `Deep learning projects/` contains
-  two small Streamlit demo apps (digit recognition, cat vs. dog classifier)
-  with their trained model files tracked via Git LFS.
+- **08-deep-learning-complete-guide/**: has its own detailed
+  [README](08-deep-learning-complete-guide/README.md) covering all 40
+  notebooks by topic. `Deep learning projects/` contains two small
+  Streamlit demo apps (digit recognition, cat vs. dog classifier) with
+  their trained model files tracked via Git LFS.
 
 ## Prerequisites
 
